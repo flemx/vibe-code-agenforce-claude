@@ -1,16 +1,42 @@
 # Agentforce Vibes Workshop - Interactive Guide
 
-A beautiful, interactive web application for the WorldTour Amsterdam Agentforce Vibes Workshop.
+A beautiful, modern interactive web application for the Pronto x Agentforce Vibes Workshop with a stunning purple-themed dark mode inspired by [Agentforce Labs](https://labs.agentforce.com/).
 
-## Features
+## 🌐 Live Demo
 
-- 📱 Responsive design with sidebar navigation
-- 💻 Beautiful code blocks with syntax highlighting and copy functionality
-- 🖼️ Clickable images that expand to full size
-- ⚡ Built with Vite for fast development and building
-- ⚛️ React-based with modern UI components
+**Live URL:** [https://pronto-agentforce-vibes-8b40b9cfc6c6.herokuapp.com/](https://pronto-agentforce-vibes-8b40b9cfc6c6.herokuapp.com/)
 
-## Getting Started
+### Screenshots
+
+<table>
+<tr>
+<td width="50%">
+
+**Dark Mode**  
+![Dark Mode](/public/images/screenshot-dark.png)
+
+</td>
+<td width="50%">
+
+**Light Mode**  
+![Light Mode](/public/images/screenshot-light.png)
+
+</td>
+</tr>
+</table>
+
+## ✨ Features
+
+- 🎨 **Modern Purple Theme** - Inspired by Agentforce Labs with gradient mesh backgrounds
+- 🌓 **Dark/Light Mode** - Beautiful purple-themed dark mode and clean white light mode
+- 📱 **Responsive Design** - Works perfectly on all screen sizes
+- 💻 **Syntax Highlighting** - Beautiful code blocks with copy functionality
+- 🖼️ **Image Lightbox** - Clickable images that expand to full size
+- 🧭 **Smart Navigation** - Sidebar and right-sidebar with step anchors
+- ⚡ **Lightning Fast** - Built with Vite for instant page loads
+- ⚛️ **Modern React** - Clean component architecture
+
+## 🚀 Getting Started
 
 ### Installation
 
@@ -48,29 +74,88 @@ Preview the production build locally:
 npm run preview
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 guide/
-├── images/              # Workshop images
+├── public/
+│   └── images/              # Workshop images and screenshots
 ├── src/
 │   ├── components/
-│   │   ├── Sidebar.jsx       # Navigation sidebar
-│   │   ├── MainContent.jsx   # Main content container
-│   │   ├── CodeBlock.jsx     # Code block with copy functionality
-│   │   └── ImageViewer.jsx   # Image viewer with lightbox
-│   ├── App.jsx          # Main app component
-│   ├── main.jsx         # Entry point
-│   └── index.css        # Global styles
+│   │   ├── Sidebar.jsx       # Navigation sidebar with theme toggle
+│   │   ├── RightSidebar.jsx  # On-page step navigation
+│   │   ├── MainContent.jsx   # All workshop content sections
+│   │   ├── CodeBlock.jsx     # Code block with syntax highlighting
+│   │   ├── ImageViewer.jsx   # Image viewer with lightbox modal
+│   │   ├── Collapsible.jsx   # Expandable content sections
+│   │   └── HeaderAnchor.jsx  # Anchored headings for navigation
+│   ├── App.jsx          # Main app component and routing
+│   ├── main.jsx         # React entry point
+│   └── index.css        # Global styles and theme tokens
 ├── index.html           # HTML entry point
 ├── vite.config.js       # Vite configuration
-└── package.json         # Dependencies
+├── Procfile             # Heroku deployment config
+├── static.json          # SPA routing configuration
+└── package.json         # Dependencies and scripts
 ```
 
-## Technologies Used
+## 🎨 Design System
 
-- React 18
-- Vite
-- React Router
-- React Syntax Highlighter
-- Lucide React (icons)
+### Color Palette
+
+**Dark Mode (Purple Theme)**
+- Background: Deep indigo `#0a0a14` with purple gradient mesh
+- Accent: Agentforce purple `#7c3aed` and soft purple `#a78bfa`
+- Cards: Dark blue-purple tones
+- Links & Interactive: Purple with hover glows
+
+**Light Mode (Clean White)**
+- Background: Pure white `#ffffff`
+- Accent: Purple `#7c3aed` for consistency
+- Cards: White with subtle borders
+- High contrast for readability
+
+### Typography
+- System fonts with optimal rendering
+- Improved letter-spacing for readability
+- JetBrains Mono for code blocks
+
+## 🛠️ Technologies Used
+
+- **React 18** - Modern React with hooks
+- **Vite 5** - Lightning-fast build tool
+- **React Router** - Client-side routing
+- **React Syntax Highlighter** - Beautiful code blocks
+- **Lucide React** - Modern icon library
+- **Serve** - Production static file server
+
+## 🚢 Deployment
+
+This app is deployed on Heroku. To deploy a new version:
+
+```bash
+# Commit your changes
+git add .
+git commit -m "Your commit message"
+
+# Push to Heroku
+git push heroku main
+```
+
+The app uses:
+- `heroku-postbuild` script to run `vite build`
+- `serve` package to serve static files
+- `Procfile` to define the web process
+- `static.json` for SPA routing configuration
+
+## 📝 Content Management
+
+All workshop content is managed in [`src/components/MainContent.jsx`](src/components/MainContent.jsx). See [CLAUDE.md](../CLAUDE.md) for detailed instructions on:
+- Creating new workshop sections
+- Adding images and code blocks
+- Updating navigation
+- Customizing the theme
+
+## 📄 License
+
+This workshop guide is created for Salesforce WorldTour events.
