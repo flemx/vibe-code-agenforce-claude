@@ -6,24 +6,9 @@ A beautiful, modern interactive web application for the Pronto x Agentforce Vibe
 
 **Live URL:** [https://pronto-agentforce-vibes-8b40b9cfc6c6.herokuapp.com/](https://pronto-agentforce-vibes-8b40b9cfc6c6.herokuapp.com/)
 
-### Screenshots
+![Workshop Guide Screenshot](/public/images/hero-screenshot.png)
 
-<table>
-<tr>
-<td width="50%">
 
-**Dark Mode**  
-![Dark Mode](/public/images/screenshot-dark.png)
-
-</td>
-<td width="50%">
-
-**Light Mode**  
-![Light Mode](/public/images/screenshot-light.png)
-
-</td>
-</tr>
-</table>
 
 ## ✨ Features
 
