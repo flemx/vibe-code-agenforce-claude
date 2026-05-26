@@ -1,6 +1,6 @@
-# Agentforce Vibes Workshop - Interactive Guide
+# Vibe Code with Agentforce & Claude Code - Workshop Guide
 
-A beautiful, modern interactive web application for the Pronto x Agentforce Vibes Workshop with a stunning purple-themed dark mode inspired by [Agentforce Labs](https://labs.agentforce.com/).
+A beautiful, modern interactive web application for the Pronto x Agentforce workshop: **Vibe Code with Claude Code**. Features a stunning purple-themed dark mode inspired by [Agentforce Labs](https://labs.agentforce.com/).
 
 ## 🌐 Live Demo
 
